@@ -1,5 +1,7 @@
 # FauxClock — public issues & releases
 
+> **News, help, and the FauxWall beta sign-up are on the [FauxApps Discord](https://discord.gg/ceyPguKNbu).**
+
 This repository is the **public issue tracker and release page** for the FauxClock Android app.
 
 The FauxClock source code itself is closed-source and lives in a private repository. Use this repo to:
